@@ -4,3 +4,5 @@ Vanilla includes a number of Block Materials which can be used. For Json, you wi
 "blockMaterial":"water"
 ```
 
+# Creating new Block Materials
+
