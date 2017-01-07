@@ -1,4 +1,4 @@
 #Vanilla
 * [[Blocks|Blocks]]
 * [[ItemStacks|ItemStacks]]
-* [[Block Materials|Block Materials]]
+* [[Block Material|Block Material]]
