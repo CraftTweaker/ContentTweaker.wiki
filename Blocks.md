@@ -14,6 +14,6 @@
 |enableStats|Boolean|No|True|Track number of times Block is mined|
 |needsRandomTick|Boolean|No|False|Most Crops use this to grow.|
 |blockSoundType|SoundType|No|Stone|See [[Resources|Resources]] for info|
-|blockParticleGravity|Float|No|1.0||
+|blockParticleGravity|Float|No|1.0|Fall speed of Block Break Particles|
 |blockMaterial|Material|Yes||See [[Resources|Resources]] for info|
 |slipperiness|Float|No|0.6|Ice's Slipperiness is 0.98|
