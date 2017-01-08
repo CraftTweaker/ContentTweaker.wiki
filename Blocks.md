@@ -11,7 +11,7 @@
 |useNeighborBrightness|Boolean|No|false|True for Slabs and Stairs|
 |blockHardness|Float|No|0.0|How long it takes to break|
 |blockResistance|Float|No|0.0|Explosion resistance|
-|enableStats|Boolean|No|True||
+|enableStats|Boolean|No|True|Track number of times Block is mined|
 |needsRandomTick|Boolean|No|False|Most Crops use this to grow.|
 |blockSoundType|SoundType|No|Stone|See [[Resources|Resources]] for info|
 |blockParticleGravity|Float|No|1.0||
