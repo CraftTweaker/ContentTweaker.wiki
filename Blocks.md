@@ -3,7 +3,7 @@
 
 |Name|Type|Required|Default Value|Notes|
 |---|---|---|---|---|
-|unlocalizedName|String|Yes|||
+|unlocalizedName|String|Yes||Name, should be all lowercase|
 |creativeTabs|CreativeTabs|No|Misc|See [[Resources|Resources]] for info|
 |fullBlock|Boolean|No|True|Can you see passed this block to those around it|
 |lightOpacity|Integer|No|255 if fullBlock is true or 0|Does Light pass through|
