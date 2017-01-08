@@ -1,5 +1,5 @@
-Welcome to the Tailored-Objects wiki!
+Welcome to the ContentTweaker wiki!
 
-# List of Objects to Tailor 
+# List of Content to Tweak
 ## Vanilla
 * [[Blocks|Blocks]]
