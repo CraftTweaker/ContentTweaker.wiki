@@ -5,9 +5,9 @@
 |---|---|---|---|---|
 |unlocalizedName|String|Yes|||
 |creativeTabs|CreativeTabs|No|Misc|See [[Resources|Resources]] for info|
-|fullBlock|Boolean|No|True||
-|lightOpacity|Integer|No|255 if fullBlock is true or 0||
-|translucent|Boolean|No|Depends on blockMaterial||
+|fullBlock|Boolean|No|True|Can you see passed this block to those around it|
+|lightOpacity|Integer|No|255 if fullBlock is true or 0|Does Light pass through|
+|translucent|Boolean|No|Depends on blockMaterial|Is see through|
 |useNeighborBrightness|Boolean|No|false|True for Slabs and Stairs|
 |blockHardness|Float|No|0.0|How long it takes to break|
 |blockResistance|Float|No|0.0|Explosion resistance|
