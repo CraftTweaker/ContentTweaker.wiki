@@ -18,6 +18,9 @@
 
 # Sample Block
 ```
+import mods.contenttweaker.VanillaFactory;
+import mods.contenttweaker.Block;
+
 var zsBlock = VanillaFactory.createBlock("zs_block");
 zsBlock.setCreativeTabs(<creativetab:misc>);
 zsBlock.setFullBlock(true);
