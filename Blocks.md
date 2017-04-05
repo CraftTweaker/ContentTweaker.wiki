@@ -15,3 +15,20 @@
 |toolLevel|int|No|2|Tool Level required to Break Block
 |blockSoundType|SoundType|No|Metal|See [[Resources|Resources]] for info|
 |blockMaterial|Material|No|Iron|See [[Resources|Resources]] for info|
+
+# Sample Block
+```
+var zsBlock = VanillaFactory.createBlock("zs_block");
+zsBlock.setCreativeTabs(<creativetab:misc>);
+zsBlock.setFullBlock(true);
+zsBlock.setLightOpacity(255);
+zsBlock.setTranslucent(true);
+zsBlock.setLightValue(15);
+zsBlock.setBlockHardness(5.0);
+zsBlock.setBlockResistance(5.0);
+zsBlock.setToolClass("pickaxe");
+zsBlock.setToolLevel(2);
+zsBlock.setBlockSoundType(<soundtype:metal>);
+zsBlock.setBlockMaterial(<material:iron>);
+zsBlock.register();
+```
