@@ -4,7 +4,7 @@
 |Name|Type|Required|Default Value|Notes|
 |---|---|---|---|---|
 |unlocalizedName|String|Yes||Name, should be all lowercase|
-|creativeTabs|CreativeTabs|No|Misc|See [[Resources|Resources]] for info|
+|creativeTab|CreativeTabs|No|Misc|See [[Resources|Resources]] for info|
 |fullBlock|boolean|No|True|Can you see passed this block to those around it|
 |lightOpacity|int|No|255 if fullBlock is true or 0|Does Light pass through|
 |translucent|boolean|No|false|Is see through|
@@ -22,7 +22,7 @@ import mods.contenttweaker.VanillaFactory;
 import mods.contenttweaker.Block;
 
 var zsBlock = VanillaFactory.createBlock("zs_block");
-zsBlock.setCreativeTabs(<creativetab:misc>);
+zsBlock.setCreativeTab(<creativetab:misc>);
 zsBlock.setFullBlock(true);
 zsBlock.setLightOpacity(255);
 zsBlock.setTranslucent(true);
