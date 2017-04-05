@@ -4,5 +4,4 @@ Welcome to the ContentTweaker wiki!
 ## Vanilla
 * [[Blocks|Blocks]]
 * [[Items|Items]]
-* [[Block Material|Block Material]]
 * [[Resources| Resources]]
