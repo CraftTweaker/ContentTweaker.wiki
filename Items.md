@@ -10,3 +10,23 @@
 |toolClass|String|No||What blocks can break|
 |toolLevel|int|No|-1|The level of blocks can be broken|
 |beaconPayment|boolean|No|false|Can this be given to a beacon to enable bonuses|
+
+```
+import mods.contenttweaker.VanillaFactory;
+import mods.contenttweaker.Item;
+import mods.contenttweaker.IItemRightClick;
+
+var zsItem = VanillaFactory.createItem("zs_item");
+zsItem.maxStackSize = 8;
+zsItem.rarity = "rare";
+zsItem.creativeTab = zsCreativeTab;
+zsItem.smeltingExperience = 10;
+zsItem.toolClass = "pickaxe";
+zsItem.toolLevel = 5;
+zsItem.beaconPayment = true;
+zsItem.itemRightClick = function(stack, world, player, hand) {
+    Commands.call("scoreboard players set @p name 5", player, world);
+    return "Pass";
+};
+zsItem.register();
+```
