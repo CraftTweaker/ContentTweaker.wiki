@@ -21,17 +21,16 @@
 import mods.contenttweaker.VanillaFactory;
 import mods.contenttweaker.Block;
 
-var zsBlock = VanillaFactory.createBlock("zs_block");
-zsBlock.setCreativeTab(<creativetab:misc>);
-zsBlock.setFullBlock(true);
-zsBlock.setLightOpacity(255);
-zsBlock.setTranslucent(true);
-zsBlock.setLightValue(15);
-zsBlock.setBlockHardness(5.0);
-zsBlock.setBlockResistance(5.0);
-zsBlock.setToolClass("pickaxe");
-zsBlock.setToolLevel(2);
-zsBlock.setBlockSoundType(<soundtype:metal>);
-zsBlock.setBlockMaterial(<material:iron>);
+var zsBlock = VanillaFactory.createBlock("zs_block", <material:iron>);
+zsBlock.creativeTab = zsCreativeTab;
+zsBlock.fullBlock = true;
+zsBlock.lightOpacity = 255;
+zsBlock.translucent = true;
+zsBlock.lightValue = 1.0;
+zsBlock.blockHardness = 5.0;
+zsBlock.blockResistance = 5.0;
+zsBlock.toolClass = "pickaxe";
+zsBlock.toolLevel = 2;
+zsBlock.blockSoundType = <soundtype:metal>;
 zsBlock.register();
 ```
