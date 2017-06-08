@@ -2,7 +2,13 @@
 * [[Blocks|Blocks]]
 * [[Items|Items]]
 * [[CreativeTab|CreativeTab]]
-* [[Resources| Resources]]
+* [[Resources|Resources]]
+* [[Functions|Functions]]
+
+# Material System V2 
+* [[Parts|Parts]]
+* [[Materials|Materials]]
+* [[Material Parts|Material Parts]]
 
 # Test Scripts
 * [[Blocks Opaque/onBreak Test|Blocks Opaque/onBreak Test]]
