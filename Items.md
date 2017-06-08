@@ -10,6 +10,7 @@
 |toolClass|String|No||What blocks can break|
 |toolLevel|int|No|-1|The level of blocks can be broken|
 |beaconPayment|boolean|No|false|Can this be given to a beacon to enable bonuses|
+|itemRightClick|IItemRightClick|No||Called when Player right clicks with this Item. See [[Functions|Functions]] for more info|
 
 ```
 import mods.contenttweaker.VanillaFactory;
