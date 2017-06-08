@@ -4,6 +4,7 @@
 * [[CreativeTab|CreativeTab]]
 * [[Resources|Resources]]
 * [[Functions|Functions]]
+* [[Models|Models]]
 
 # Material System V2 
 * [[Parts|Parts]]
