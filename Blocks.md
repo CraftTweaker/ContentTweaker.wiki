@@ -15,6 +15,12 @@
 |toolLevel|int|No|2|Tool Level required to Break Block
 |blockSoundType|SoundType|No|Metal|See [[Resources|Resources]] for info|
 |blockMaterial|Material|No|Iron|See [[Resources|Resources]] for info|
+|enumBlockRenderType|EnumBlockRenderType|No|"MODEL"|See [[Models|Models]] for info|
+|slipperiness|float|No|0.6f|Ice blocks are 0.98f|
+|onBlockPlace|IBlockAction|No||Called when Block is placed. See [[Functions|Functions]] for more info|
+|onBlockBreak|IBlockAction|No||Called when Block is broken. See [[Functions|Functions]] for more info|
+|blockLayer|BlockRenderLayer|No|"SOLID"|See [[Models|Models]] for info|
+
 
 # Sample Block
 ```
