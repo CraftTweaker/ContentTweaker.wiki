@@ -1,5 +1,6 @@
 Scripts built to test all of the pieces built to be used with the new Materials System replacing the one currently in BASE
 
+    #loader contenttweaker
     //////////
     // Calls
     //////////
